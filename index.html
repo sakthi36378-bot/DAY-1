@@ -1,0 +1,337 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML All Tags Demo</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: white;
+            padding: 30px;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(120deg, #ff512f, #dd2476);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px #0005;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        section {
+            background: #ffffff12;
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border: 1px solid #ffffff25;
+        }
+
+        h2 {
+            color: #00e5ff;
+            margin-bottom: 18px;
+        }
+
+        h3, h4, h5, h6 {
+            margin: 10px 0;
+            color: #ffd166;
+        }
+
+        p {
+            line-height: 1.8;
+            margin: 10px 0;
+        }
+
+        a {
+            color: #00e5ff;
+        }
+
+        button {
+            background: linear-gradient(45deg, #ff512f, #dd2476);
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            margin: 10px 5px;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        img {
+            width: 200px;
+            border-radius: 15px;
+            margin: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ffffff50;
+            text-align: center;
+        }
+
+        th {
+            background: #dd2476;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🚀 HTML All Tags</h1>
+        <p>Learn HTML Tags With Beautiful Design</p>
+        <button onclick="alert('Welcome to HTML!')">
+            Explore Now
+        </button>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>1. Heading Tags</h2>
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <h3>Heading 3</h3>
+            <h4>Heading 4</h4>
+            <h5>Heading 5</h5>
+            <h6>Heading 6</h6>
+        </section>
+
+        <section>
+            <h2>2. Text Formatting Tags</h2>
+            <p>This is a paragraph.</p>
+            <b>Bold Text</b><br>
+            <strong>Strong Text</strong><br>
+            <i>Italic Text</i><br>
+            <em>Emphasized Text</em><br>
+            <u>Underline Text</u><br>
+            <mark>Highlighted Text</mark><br>
+            <small>Small Text</small><br>
+            <del>Deleted Text</del><br>
+            <ins>Inserted Text</ins><br>
+            H<sub>2</sub>O <br>
+            X<sup>2</sup><br>
+            <code>console.log("Hello")</code>
+            <blockquote>
+                Learning HTML is fun!
+            </blockquote>
+            <abbr title="Hyper Text Markup Language">
+                HTML
+            </abbr>
+        </section>
+
+        <section>
+            <h2>3. Link & Image Tags</h2>
+            <a href="https://www.google.com" target="_blank">
+                Visit Google
+            </a>
+            <br><br>
+            <img src="https://picsum.photos/300/180"
+                 alt="Beautiful nature image">
+            <figure>
+                <img src="https://picsum.photos/301/180"
+                     alt="Nature">
+                <figcaption>Beautiful Nature</figcaption>
+            </figure>
+        </section>
+
+        <section>
+            <h2>4. List Tags</h2>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+            </ul>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Learn HTML</li>
+                <li>Learn CSS</li>
+                <li>Learn JavaScript</li>
+            </ol>
+
+            <h3>Description List</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Structure of a webpage</dd>
+                <dt>CSS</dt>
+                <dd>Style of a webpage</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>5. Table Tags</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Course</th>
+                        <th>Mark</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Arun</td>
+                        <td>HTML</td>
+                        <td>95</td>
+                    </tr>
+                    <tr>
+                        <td>Priya</td>
+                        <td>CSS</td>
+                        <td>90</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Total Students</td>
+                        <td>2</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section>
+            <h2>6. Form Tags</h2>
+            <form>
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter email">
+
+                <label>Password:</label>
+                <input type="password" placeholder="Password">
+
+                <label>Date:</label>
+                <input type="date">
+
+                <label>Gender:</label>
+                <select>
+                    <option>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+
+                <label>Message:</label>
+                <textarea rows="4"
+                    placeholder="Enter message"></textarea>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>7. Media Tags</h2>
+
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="audio.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <h3>Video</h3>
+            <video width="100%" height="250" controls>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+
+        <section>
+            <h2>8. Other HTML Tags</h2>
+
+            <details>
+                <summary>Click to Learn HTML</summary>
+                <p>HTML is used to create webpages.</p>
+            </details>
+
+            <p>Progress:</p>
+            <progress value="75" max="100"></progress>
+
+            <p>Skill Level:</p>
+            <meter value="0.8">80%</meter>
+
+            <p>Current Time: 
+                <time datetime="2026-12-11">December 11, 2026</time>
+            </p>
+
+            <hr>
+
+            <pre>
+Welcome to HTML!
+This is preformatted text.
+            </pre>
+
+            <p>
+                Keyboard shortcut:
+                <kbd>Ctrl + S</kbd>
+            </p>
+        </section>
+
+        <section>
+            <h2>9. Semantic HTML Tags</h2>
+            <article>
+                <h3>Article Title</h3>
+                <p>This is an article section.</p>
+            </article>
+
+            <aside>
+                This is an aside section.
+            </aside>
+
+            <nav>
+                <a href="#top">Home</a> |
+                <a href="#footer">Footer</a>
+            </nav>
+        </section>
+
+    </main>
+
+    <footer id="footer">
+        <p>© 2026 HTML Learning Project</p>
+        <p>Designed with ❤️ using HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
